@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left {
+  width: 50%;
+  background: linear-gradient(to bottom right, #080cd7, #44ed66);
+  color: white;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.2);
+}
+
+.content {
+  position: relative;
+  padding: 50px;
+}
+
+.content h1 {
+  font-size: 40px;
+}
+
+.info p {
+  margin: 10px 0;
+}
+
+.right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f5f5;
+}
+
+.form-box {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.cep-group {
+  display: flex;
+  gap: 10px;
+}
+
+.cep-group input {
+  flex: 1;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background: #0a9424;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.grid {
+  display: flex;
+  gap: 10px;
+}
+.logo-left {
+  width: 450px;
+  margin-top: 10px;
+}

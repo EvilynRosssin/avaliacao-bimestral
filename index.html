@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="left">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1>Bem-vindo!</h1>
+      <p>Crie sua conta e tenha acesso a todos os nossos serviços.</p>
+
+      <div class="info">
+        <p>✔ Processo rápido</p>
+        <p>✔ Dados protegidos</p>
+        <p>✔ Acesso imediato</p>
+      </div>
+
+      <img src="logo.png" class="logo-left">
+    </div>
+  </div>
+
+  <div class="right">
+    <div class="form-box">
+      <h2>Cadastro de Usuário</h2>
+
+      <form>
+
+        <input type="text" placeholder="Nome completo">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Senha">
+
+        <h3>Endereço</h3>
+
+        <div class="cep-group">
+          <input type="text" id="cep" placeholder="CEP">
+          <button type="button" onclick="buscarCEP()">Buscar</button>
+        </div>
+
+        <input type="text" id="rua" placeholder="Rua">
+        
+        <div class="grid">
+          <input type="text" id="cidade" placeholder="Cidade">
+          <input type="text" id="estado" placeholder="Estado">
+        </div>
+
+        <button type="submit" class="submit">Criar Conta</button>
+
+      </form>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
